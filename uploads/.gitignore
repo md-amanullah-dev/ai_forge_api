@@ -1,0 +1,5 @@
+# Ignore all files in uploads directory
+*
+# But keep this directory structure
+!.gitignore
+!.gitkeep 
